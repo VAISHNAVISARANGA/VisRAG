@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+httpx
+pymupdf
+pillow
+rank-bm25
+numpy
+sentence-transformers
+pytest
